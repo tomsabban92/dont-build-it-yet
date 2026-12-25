@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tom Sabban//Dont build it yet//EN
+BEGIN:VEVENT
+UID:dont-build-it-yet-20261230@tomsabban92.github.io
+DTSTAMP:20261225T150000Z
+DTSTART:20261230T100000Z
+DTEND:20261230T101500Z
+SUMMARY:Don't build it. Yet. The full talk is public
+DESCRIPTION:Tom Sabban's ProductX #14 talk on smoke tests: the ideas\, slides and full article.\nhttps://tomsabban92.github.io/dont-build-it-yet/
+URL:https://tomsabban92.github.io/dont-build-it-yet/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The full talk is public
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
